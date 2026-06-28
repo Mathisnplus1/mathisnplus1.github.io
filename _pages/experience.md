@@ -11,9 +11,10 @@ redirect_from:
 ---
 
 ## AI Scientist Intern - [Project Numina](https://projectnumina.ai/)
+<em>(Temporary NDA — further details available upon request.)</em>
 <div style="flex: 1; text-align: justify; margin-right: 20px;">
     <p>Feb. 2026 - Present<br>
-    Working at <a href="https://projectnumina.ai/">Project Numina</a>, a non-profit advancing open-source AI for science. I am developing an optimization system that combines Reinforcement Learning with Graph Neural Networks to tackle mathematically complex problems involving symbolic computation and poly-exponential complexity growth. The training pipeline scales RL agents across high-dimensional search spaces using Ray for distributed multi-GPU training. <em>(Temporary NDA — further details available upon request.)</em></p>
+    Working at <a href="https://projectnumina.ai/">Project Numina</a>, a non-profit advancing open-source AI for science. I am developing an optimization system that combines Reinforcement Learning with Graph Neural Networks to tackle mathematically complex problems involving symbolic computation and poly-exponential complexity growth. The training pipeline scales RL agents across high-dimensional search spaces using Ray for distributed multi-GPU training. I am also optimizing physics software for faster calculations and building a HuggingFace dataset to be used by physicists for benchmarking.</p>
 </div>
 
 ---
@@ -28,15 +29,10 @@ redirect_from:
 ---
 
 ## AI Scientist Intern - [Neuralk-AI](https://www.neuralk-ai.com/)
-<div style="display: flex; align-items: center;">
-  <div style="flex: 1; text-align: justify; margin-right: 20px;">
+<div style="flex: 1; text-align: justify; margin-right: 20px;">
     <p>4 months<br>
     May. 2025 - Aug. 2025<br>
     Contributed to the development of <a href="https://www.neuralk-ai.com/">Neuralk AI</a>’s Tabular Foundation Model (NICL) by improving upon state-of-the-art synthetic data generators and building a flexible library to optimize them. These generators produce the synthetic data used to pretrain NICL and play a key role in enabling the model to generalize across diverse tabular data use cases, powering high-impact enterprise applications in commerce and beyond.</p>
-  </div>
-  <div style="flex: 1;">
-    <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7357056042989428736?collapsed=1" height="250" width="350" frameborder="0" allowfullscreen="" title="Post intégré"></iframe>
-  </div>
 </div>
 [[GitHub](https://github.com/Neuralk-AI)]
 
