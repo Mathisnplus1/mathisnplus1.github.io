@@ -24,9 +24,9 @@ author:
   avatar           : "IMG-20240829-WA0026~5.jpg"
   name             : "Mathis Reymond"
   pronouns         : # example: "she/her"  
-  bio              : "M.Sc. student in Cognitive Science"
+  bio              : "Independent Researcher in AI Foundations & AI for Science"
   location         : #"Earth"
-  employer         : "Sorbonne University"
+  employer         : #"Sorbonne University"
   uri              : # URL
   email            : "mathis.reymond74@gmail.com" 
 

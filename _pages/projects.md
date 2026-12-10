@@ -9,10 +9,11 @@ author_profile: true
 ## CogGames - National Research Initiative for Cognitive Science
 <div style="display: flex; align-items: center;">
   <div style="flex: 1; text-align: justify; margin-right: 20px;">
-    <p>Jun. 2024 - Present<br>
-    As an active participant of <b><a href="https://www.inshs.cnrs.fr/fr/evenement/coggames-24h-de-prospectives-en-cognition">CogGames</a></b>, a French national research initiative in <b>cognitive science</b>, I take part in conferences, workshops, and meetings bringing together neuroscientists, AI researchers, linguists, and philosophers. I am <b>leading the writing of an interdisciplinary paper</b> surveying synergies between <b>AI and cognitive science</b> (with 7 researchers), and <b>co-authoring a second paper</b> on language in cognitive science. My contribution focuses on (1) what current language and reasoning models lack compared to human capabilities, and (2) the extent to which advances in LLMs do, or do not, constitute a break from traditional cognitivist theories of language.</p>
+    <p>Jun. 2024 - 2026<br>
+    As an active participant of <b><a href="https://www.inshs.cnrs.fr/fr/evenement/coggames-24h-de-prospectives-en-cognition">CogGames</a></b>, a French national research initiative in <b>cognitive science</b>, I took part in conferences, workshops, and meetings bringing together neuroscientists, AI researchers, linguists, experimental psychologists, and philosophers. I <b>coordinated and wrote an interdisciplinary paper</b> surveying synergies between <b>AI and cognitive science</b> (with 7 researchers), and <b>co-authored a second paper</b> on language in cognitive science. Both papers have been <b>published in <i>Intellectica</i></b> (vol. 84, 2026). My contribution focused on (1) what current language and reasoning models lack compared to human capabilities, and (2) the extent to which advances in LLMs do, or do not, constitute a break from traditional cognitivist theories of language.</p>
   </div>
 </div>
+[[Paper - AI and Cognition](https://intellectica.org/en/artificial-intelligence-and-cognition-between-functional-performance-and-structural-limitations)] [[Paper - Language in Cognitive Science](https://intellectica.org/en/contemporary-theoretical-issues-cognitive-science-investigation-based-concept-language)]
 
 
 ---
@@ -30,17 +31,6 @@ author_profile: true
 
 [[Paper](/files/custom_knn.pdf)]
 
-
----
-## ARC Challenge
-<div style="display: flex; align-items: center;">
-  <div style="flex: 1; text-align: justify; margin-right: 20px;">
-    <p>The Artificial Reasoning Corpus (ARC) is a dataset designed to evaluate machine reasoning capabilities. The <a href="https://arcprize.org/">ARC Prize 2024</a> is an award for advancements in <b>AI reasoning</b>, recognizing innovative research that pushes the boundaries of machine reasoning performance using the ARC dataset. The limited number of samples per puzzle prevents statistical learning of puzzle peculiarities, calling for <b>neuro-symbolic</b> approaches instead. Current methods heavily rely on human-crafted elementary transformations, which are combined in search of the puzzle's transformation, a process that falls short of the challenge's goals. <!--My approach focuses on <b>inductive biases</b>, aiming to let features <b>emerge</b> from a minimal set of constraints with minimal human intervention. --></p>
-  </div>
-  <div style="flex: 1;">
-    <img src="/images/ARC.png" alt="ARC" style="max-width: 90%;">
-  </div>
-</div>
 
 ---
 ## Graph Signal Processing

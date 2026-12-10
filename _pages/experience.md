@@ -13,8 +13,8 @@ redirect_from:
 ## AI Scientist Intern - [Project Numina](https://projectnumina.ai/)
 <em>(Temporary NDA — further details available upon request.)</em>
 <div style="flex: 1; text-align: justify; margin-right: 20px;">
-    <p>Feb. 2026 - Present<br>
-    Working at <a href="https://projectnumina.ai/">Project Numina</a>, a non-profit advancing open-source AI for science. I am developing an optimization system that combines Reinforcement Learning with Graph Neural Networks to tackle mathematically complex problems involving symbolic computation and poly-exponential complexity growth. The training pipeline scales RL agents across high-dimensional search spaces using Ray for distributed multi-GPU training. I am also optimizing physics software for faster calculations and building a HuggingFace dataset to be used by physicists for benchmarking.</p>
+    <p>Feb. 2026 - Aug. 2026<br>
+    Worked at <a href="https://projectnumina.ai/">Project Numina</a>, a non-profit advancing open-source AI for science. I developed an optimization system that combines Reinforcement Learning with Graph Neural Networks to tackle mathematically complex problems involving symbolic computation and poly-exponential complexity growth. The training pipeline scales RL agents across high-dimensional search spaces using Ray for distributed multi-GPU training. I also optimized physics software for faster calculations and built a HuggingFace dataset to be used by physicists for benchmarking.</p>
 </div>
 
 ---
