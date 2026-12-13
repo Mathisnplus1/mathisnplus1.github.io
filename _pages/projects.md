@@ -10,7 +10,7 @@ author_profile: true
 <div style="display: flex; align-items: center;">
   <div style="flex: 1; text-align: justify; margin-right: 20px;">
     <p>Jul. 2026 - Dec. 2026<br>
-    <b><a href="https://uncl-web.web.app">UNCL</a></b> generates French spoonerisms (<i>contrepèteries</i>): it swaps sounds in a sentence to form a new one made of real, correctly spelled words. UNCL is currently a purely symbolic that I will soon connect to a neural model for better sentence generation. The core of the engine uses <b>dynamic programming</b> over a weighted trie. To perform French phonemization, I built an <b>agentic loop</b> where an LLM agent edits the phonetic rules under <b>anti-overfitting</b> guardrails.</p>
+    <b><a href="https://uncl-web.web.app">UNCL</a></b> generates French spoonerisms (<i>contrepèteries</i>): it swaps sounds in a sentence to form a new one made of real, correctly spelled words. UNCL is currently a purely symbolic engine that I will soon connect to a neural model for better sentence generation. The core of the engine uses <b>dynamic programming</b> over a weighted trie. To perform French phonemization, I built an <b>agentic loop</b> where an LLM agent edits the phonetic rules under <b>anti-overfitting</b> guardrails.</p>
   </div>
   <div style="flex: 1;">
     <img src="/images/UNCL.png" alt="A spoonerism as a swap of two phoneme blocks" style="max-width: 95%;">
