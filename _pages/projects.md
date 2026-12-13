@@ -10,10 +10,10 @@ author_profile: true
 <div style="display: flex; align-items: center;">
   <div style="flex: 1; text-align: justify; margin-right: 20px;">
     <p>Jul. 2026 - Dec. 2026<br>
-    <b><a href="https://uncl-web.web.app">UNCL</a></b> generates French spoonerisms (<i>contrepèteries</i>): it swaps sounds in a sentence to form a new one made of real, correctly spelled words, with <b>no neural network</b>. The search uses <b>dynamic programming</b>: I extended a <b>meet-in-the-middle</b> algorithm to weighted word segmentation over a trie, with exact pruning, then rerank candidates with a <b>Viterbi</b> pass under a grammar model. The expected answer now ranks first for 137 of 237 known spoonerisms, against 74 before. To improve French phonemization, I built an <b>agentic loop</b> where an LLM agent edits the phonetic rules under <b>anti-overfitting</b> guardrails: held-out accuracy rose from 79.8% to 92.9% while the rule set shrank from 182 to 71 rules.</p>
+    <b><a href="https://uncl-web.web.app">UNCL</a></b> generates French spoonerisms (<i>contrepèteries</i>): it swaps sounds in a sentence to form a new one made of real, correctly spelled words. UNCL is currently a purely symbolic that I will soon connect to a neural model for better sentence generation. The core of the engine uses <b>dynamic programming</b> over a weighted trie. To perform French phonemization, I built an <b>agentic loop</b> where an LLM agent edits the phonetic rules under <b>anti-overfitting</b> guardrails.</p>
   </div>
   <div style="flex: 1;">
-    <img src="/images/UNCL.png" alt="UNCL web app" style="max-width: 95%;">
+    <img src="/images/UNCL.png" alt="A spoonerism as a swap of two phoneme blocks" style="max-width: 95%;">
   </div>
 </div>
 [[Try it](https://uncl-web.web.app)]
